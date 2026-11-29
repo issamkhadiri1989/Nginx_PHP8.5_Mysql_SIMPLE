@@ -18,6 +18,10 @@ services:
             - internal_network
 
     fpm:
+        extra_hosts:
+            - "host.docker.internal:host-gateway"
+        environment:
+            PHP_IDE_CONFIG: "serverName=localhost"
         build:
             context: ./infra/
             dockerfile: ./php/Dockerfile
