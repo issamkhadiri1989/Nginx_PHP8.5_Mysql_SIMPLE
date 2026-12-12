@@ -8,7 +8,7 @@ services:
         restart: always
         ports:
             - "${NGINX_HTTP_PORT:-80}:80"
-            - "${NGINX_HTTPS_PORT:-80}:443"
+            - "${NGINX_HTTPS_PORT:-443}:443"
         volumes:
             - ./app:/var/www/html:ro,cached
             - ./infra/nginx/conf.d:/etc/nginx/conf.d
