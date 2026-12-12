@@ -58,6 +58,6 @@ RUN pecl install xdebug-3.5.1 && \
 
 # Install the Symfony CLI
 RUN curl -1sLf 'https://dl.cloudsmith.io/public/symfony/stable/setup.deb.sh' | bash && \
-     apt install symfony-cli
+     apt-get install -y --no-install-recommends symfony-cli
 
 USER root
